@@ -32,7 +32,7 @@ crypto_homomorphe/
 ├── client/
 │   └── client.py        # Chiffrement, envoi, déchiffrement
 │
-├── server/
+├── serveur/
 │   └── server.py        # Opérations homomorphes sur données chiffrées
 │
 ├── main.py              # Point d'entrée – orchestre la simulation
@@ -83,7 +83,7 @@ python main.py
 
 Résultat attendu :
 ```
-[Client] ✔ Les calculs homomorphes sont CORRECTS !
+[Client] Les calculs homomorphes sont CORRECTS !
   Somme   des glycémies :    747  (attendu : 747)
   Moyenne des glycémies :     93  (attendu : 93)
 ```
